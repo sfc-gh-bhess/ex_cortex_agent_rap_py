@@ -1,4 +1,4 @@
-# Cortex Agents with Row Access Policies and React (with FastAPI Backend)
+# Cortex Agents with Row Access Policies and React (with FastAPI Backend) 
 
 This repo shows a React frontend paired with a Python FastAPI backend that integrates with Snowflake Cortex Agents. The backend handles login (JWT), calls to `/api/v2/cortex/agent:run`, streams results to the frontend, detects SQL tool output, executes SQL via `/api/v2/statements`, and continues streaming.
 
